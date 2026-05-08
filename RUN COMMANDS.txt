@@ -1,0 +1,14 @@
+# Backend
+mkdir ghost-protocol-backend && cd ghost-protocol-backend
+npm init -y
+npm i express mongoose bcrypt jsonwebtoken multer cors express-rate-limit helmet compression
+mkdir uploads
+# Add server.js
+npm start
+
+# Frontend (new terminal)
+npx create-react-app ghost-protocol-frontend
+cd ghost-protocol-frontend
+npm i axios
+# Replace App.js & App.css
+npm start

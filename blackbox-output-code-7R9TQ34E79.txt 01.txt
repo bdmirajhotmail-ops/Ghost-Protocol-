@@ -1,0 +1,10 @@
+ghost-protocol/
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   └── uploads/
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   └── package.json
+└── README.md

@@ -1,0 +1,3 @@
+# Backend: Railway.app (with MongoDB Atlas)
+# Frontend: Vercel.com
+# Files: AWS S3 + CloudFront
